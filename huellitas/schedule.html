@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Recordatorio de citas huellitas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* small custom tweaks */
+    .brand-color { --tw-bg-opacity:1; background-color: rgba(59,130,246,var(--tw-bg-opacity)); }
+    .card { background: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(245,247,255,0.9)); box-shadow: 0 6px 18px rgba(2,6,23,0.08); border-radius: 14px; }
+  </style>
+</head>
+<body class="bg-gradient-to-br from-blue-50 to-rose-50 min-h-screen text-slate-800">
+<div class="max-w-5xl mx-auto p-6">
+
+<h1 class="text-2xl font-bold mb-4">Recordar atención</h1>
+<div class="card p-6">
+  <form onsubmit="event.preventDefault(); alert('Se envió un correo de recordatorio.'); window.location='dashboard.html';" class="grid grid-cols-2 gap-4">
+    <label class="col-span-2">
+      <div class="text-sm font-medium mb-1">Mascota</div>
+      <select class="w-full p-3 rounded-lg border">
+        <option>Firulais</option>
+        <option>Misi</option>
+      </select>
+    </label>
+
+    <label>
+      <div class="text-sm font-medium mb-1">Tipo de atención</div>
+      <select class="w-full p-3 rounded-lg border">
+        <option>Vacunación</option>
+        <option>Desparasitación</option>
+        <option>Consulta general</option>
+        <option>Baño</option>
+      </select>
+    </label>
+
+    <label>
+      <div class="text-sm font-medium mb-1">Fecha</div>
+      <input type="date" class="w-full p-3 rounded-lg border" />
+    </label>
+
+    <label>
+      <div class="text-sm font-medium mb-1">Hora</div>
+      <input type="time" class="w-full p-3 rounded-lg border" />
+    </label>
+
+    <div class="col-span-2">
+      <button class="brand-color text-white p-3 rounded-lg w-full">Recordar cita</button>
+    </div>
+  </form>
+</div>
+
+</div>
+</body>
+</html>

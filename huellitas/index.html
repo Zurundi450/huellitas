@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Iniciar sesión - Carnet Mascotas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .brand-color { --tw-bg-opacity:1; background-color: rgba(59,130,246,var(--tw-bg-opacity)); }
+    .card { background: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(245,247,255,0.9)); box-shadow: 0 6px 18px rgba(2,6,23,0.08); border-radius: 14px; }
+  </style>
+</head>
+<body class="bg-gradient-to-br from-blue-50 to-rose-50 min-h-screen text-slate-800">
+<div class="max-w-5xl mx-auto p-6">
+
+<div class="flex items-center gap-8">
+  <div class="w-1/2">
+    <img src="Logo.jpg" alt="logo" class="rounded-xl shadow-lg" />
+  </div>
+  <div class="w-1/2 card p-8">
+    <h1 class="text-2xl font-bold mb-4">Bienvenido a huellitas 🐾</h1>
+    <p class="text-sm text-slate-600 mb-6">Accede para ver y gestionar las vacunas, citas y el historial de tus mascotas.</p>
+    
+    <!-- Action corregido: apunta a sesion/login.php -->
+    <form action="sesion/login.php" method="POST" class="space-y-4">
+      <input name="email" type="email" placeholder="Correo electrónico" required class="w-full p-3 rounded-lg border border-slate-200 focus:outline-none" />
+      <input name="password" type="password" placeholder="Contraseña" required class="w-full p-3 rounded-lg border border-slate-200 focus:outline-none" />
+      <div class="flex items-center justify-between">
+        <a class="text-sm text-blue-600" href="register.html">Crear cuenta</a>
+      </div>
+      <button type="submit" class="w-full brand-color text-white p-3 rounded-lg font-semibold">Iniciar sesión</button>
+    </form>
+  </div>
+</div>
+
+</div>
+</body>
+</html>

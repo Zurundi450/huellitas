@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ficha de mascota - Carnet Mascotas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* small custom tweaks */
+    .brand-color { --tw-bg-opacity:1; background-color: rgba(59,130,246,var(--tw-bg-opacity)); }
+    .card { background: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(245,247,255,0.9)); box-shadow: 0 6px 18px rgba(2,6,23,0.08); border-radius: 14px; }
+  </style>
+</head>
+<body class="bg-gradient-to-br from-blue-50 to-rose-50 min-h-screen text-slate-800">
+<div class="max-w-5xl mx-auto p-6">
+
+<div class="flex items-center gap-6 mb-6">
+  <img src="https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=1234567890abcdef1234567890abcdef" class="w-28 h-28 rounded-full object-cover" />
+  <div>
+    <h1 class="text-2xl font-bold">Firulais</h1>
+    <p class="text-sm text-slate-600">Perro · Labrador · Nac: 2019-05-10</p>
+    <div class="mt-3 flex gap-3">
+      <a href="schedule.html" class="brand-color text-white p-2 rounded-lg">Agendar atención</a>
+      <a href="history.html" class="p-2 border rounded-lg">Ver historial</a>
+    </div>
+  </div>
+</div>
+
+<div class="grid grid-cols-2 gap-6">
+  <div class="card p-4">
+    <h3 class="font-semibold mb-3">Datos</h3>
+    <ul class="text-sm text-slate-600 space-y-2">
+      <li><strong>Nombre:</strong> Firulais</li>
+      <li><strong>Especie:</strong> Perro</li>
+      <li><strong>Raza:</strong> Labrador</li>
+
+    </ul>
+  </div>
+
+  <div class="card p-4">
+    <h3 class="font-semibold mb-3">Últimas atenciones</h3>
+    <ul class="space-y-3 text-sm">
+    </ul>
+  </div>
+</div>
+
+</div>
+</body>
+</html>
